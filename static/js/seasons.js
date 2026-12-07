@@ -71,7 +71,7 @@ var seasons = [
   {
     id:'winter',
     name:'Winter',
-    flag:'Winter 2026 \u00b7 coming soon',
+    flag:'Winter 2026 \u00b7 Giving',
     blurb:'Something is waiting past the first snow.',
     colors:{
       ink:'#0e1d33', ink2:'#1a3150', moon:'#e8f3ff', candle:'#8fd3ff',
@@ -97,10 +97,10 @@ var seasons = [
     flag:'Valentine 2027 \u00b7 coming soon',
     blurb:'Something is waiting past the first snow.',
     colors:{
-      ink:'#a722a0', ink2:'#8835a8', moon:'#cc0f57', candle:'#ee9ce0',
-      fog:'#db3f54', glow:'#842a75', road:'#910f45', navbg:'rgba(51, 14, 46, 0.92)'
+      ink:'#7e0a14', ink2:'#5f3030', moon:'#cc0f57', candle:'#913f83',
+      fog:'#ca5968', glow:'#661859', road:'#5c092b', navbg:'rgba(51, 14, 46, 0.92)'
     },
-    clues:["It is cold outside.","Lights and sparkle.","Warm drinks required.","A new year begins."]
+    clues:["Cutting Shapes.","Lights and sprinkles.","Hope you are hungry.","Pink bettery be a fav color."]
   }
 
 ];
