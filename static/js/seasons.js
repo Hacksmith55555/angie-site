@@ -97,8 +97,8 @@ var seasons = [
     flag:'Valentine 2027 \u00b7 coming soon',
     blurb:'Something is waiting past the first snow.',
     colors:{
-      ink:'#7e0a14', ink2:'#5f3030', moon:'#cc0f57', candle:'#913f83',
-      fog:'#ca5968', glow:'#661859', road:'#5c092b', navbg:'rgba(51, 14, 46, 0.92)'
+      ink:'#331426', ink2:'#50213b', moon:'#ffe8f0', candle:'#ff9fc4',
+      fog:'#c97fa0', glow:'#842a56', road:'#772c50', navbg:'rgba(51,20,38,.92)'
     },
     clues:["Cutting Shapes.","Lights and sprinkles.","Hope you are hungry.","Pink bettery be a fav color."]
   }
