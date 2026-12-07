@@ -1,4 +1,4 @@
-# October, After Dark — Flask + Render persistent storage
+# Christmas, Jesus Birthday! — Flask + Render persistent storage
 
 This version keeps the existing October, After Dark frontend and replaces the old Claude/shared-storage code with a Flask backend.
 
