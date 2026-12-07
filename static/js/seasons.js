@@ -77,6 +77,29 @@ var seasons = [
       ink:'#0e1d33', ink2:'#1a3150', moon:'#e8f3ff', candle:'#8fd3ff',
       fog:'#7fa3c9', glow:'#2a5584', road:'#2c4d77', navbg:'rgba(14,29,51,.92)'
     },
+    stops:[
+    // These are starter ideas. Change, delete or add lines any time.
+      ["Cook a big dinner together","It smells amazing, and we both help"],
+      ["Build a blanket fort","Bring every blanket we own"],
+      ["Decorate the place for Christmas","Think lights, trees, and presents"],
+      ["Hot chocolate bar","Marshmallows, whipped cream, the works"],
+      ["Dooms Day movie night","The end of the world is coming, but we have snacks"],
+      ["Look at Christmas lights","Get a hot drink and drive around"],
+      ["Start the Christmas playlist","Is it too early? Never"],
+      ["Video game night","Find a new co-op game to play together"],
+      ["A surprise date","I planned it, you just show up"]
+    ]
+  },
+
+  {
+    id:'valentine',
+    name:'Valentine',
+    flag:'Valentine 2027 \u00b7 coming soon',
+    blurb:'Something is waiting past the first snow.',
+    colors:{
+      ink:'#a722a0', ink2:'#8835a8', moon:'#cc0f57', candle:'#ee9ce0',
+      fog:'#db3f54', glow:'#842a75', road:'#910f45', navbg:'rgba(51, 14, 46, 0.92)'
+    },
     clues:["It is cold outside.","Lights and sparkle.","Warm drinks required.","A new year begins."]
   }
 
